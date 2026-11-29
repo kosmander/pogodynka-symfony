@@ -1,0 +1,9 @@
+city,country,date,celsius,fahrenheit
+{%- for measurement in measurements -%}
+{{- "\n" -}}
+{{- city -}}
+,{{- country -}}
+,{{- measurement.date|date('Y-m-d') -}}
+,{{- measurement.temperature -}}
+,{{- measurement.getFahrenheit() -}}
+{%- endfor -%}

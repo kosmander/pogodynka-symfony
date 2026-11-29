@@ -124,4 +124,13 @@ class Measurement
 
         return $this;
     }
+
+    public function getFahrenheit(): ?string
+    {
+        if ($this->temperature === null) {
+            return null;
+        }
+
+        return (string) (($this->temperature * 9 / 5) + 32);
+    }
 }
